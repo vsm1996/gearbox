@@ -1,0 +1,21 @@
+{
+  "name": "gearbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototype model router for Claude: pick a gear per task, hand off cleanly, downshift on a failed check.",
+  "type": "module",
+  "scripts": {
+    "gearbox": "tsx src/cli.ts",
+    "demo": "tsx src/demo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.10.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

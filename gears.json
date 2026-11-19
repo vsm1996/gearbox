@@ -1,0 +1,30 @@
+{
+  "_comment": "Ordered low gear (heavy, powerful) to high gear (light, fast). Downshifting moves one entry toward the top. Model IDs and prices checked against platform.claude.com/docs/en/about-claude/models/overview on 2026-11-19.",
+  "gears": [
+    {
+      "name": "low",
+      "model": "claude-fable-5-2",
+      "relative_cost": 80,
+      "price_per_mtok": { "input": 8, "output": 40 },
+      "good_at": "Planning, architecture, ambiguous or open-ended asks, judgment calls, anything where a wrong answer is expensive.",
+      "ratio": { "effort": "high" },
+      "fallbacks": "default"
+    },
+    {
+      "name": "mid",
+      "model": "claude-sonnet-5-5",
+      "relative_cost": 20,
+      "price_per_mtok": { "input": 2, "output": 10 },
+      "good_at": "Normal coding and writing: implementing a well-specified change, drafting, summarizing, explaining.",
+      "ratio": { "effort": "medium" }
+    },
+    {
+      "name": "high",
+      "model": "claude-haiku-5-5",
+      "relative_cost": 1,
+      "price_per_mtok": { "input": 0.1, "output": 0.5 },
+      "good_at": "Formatting, classification, extraction, simple mechanical edits, short rewrites.",
+      "ratio": { "effort": "low" }
+    }
+  ]
+}

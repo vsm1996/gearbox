@@ -51,6 +51,9 @@ Every gear receives the same **handoff** shape (`src/types.ts`):
 
 - **`shifting-rules.md`** is plain language and is given to the classifier
   word for word. Edit it to change routing; no code changes.
+  A caller that routes a different kind of work can pass its own rules file:
+  `classify(handoff, ledger, "/path/to/rules.md")`. Without the third
+  argument the file above is used.
 - **`gears.json`** lists the gears, ordered low to high. Per gear:
 
   | Field | Meaning |
